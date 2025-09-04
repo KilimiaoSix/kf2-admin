@@ -149,3 +149,21 @@
 - 浏览器: Chrome 80+, Firefox 75+, Safari 13+
 - Go 版本: 1.22+
 - 硬件: 最低 1GB RAM, 10GB 磁盘空间
+
+## 许可证
+
+本项目采用 **GNU General Public License v3.0** (GPL-3.0) 开源许可证。
+
+**作者**: [kilimiao](https://github.com/kilimiao)  
+**版权所有 © 2024 kilimiao**
+
+### 许可证要求
+
+- 分发软件时必须提供源代码
+- 修改后的版本必须明确标注
+- 必须保留原始许可证声明
+- 自动授予相关专利的使用许可
+
+### 完整许可证
+
+完整的许可证文本请查看 [LICENSE](../LICENSE) 文件。

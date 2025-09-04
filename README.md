@@ -2,6 +2,10 @@
 
 一个用 Go 语言开发的轻量级 Killing Floor 2 服务器管理后台，专为资源有限的 VPS 环境设计。
 
+**作者**: [kilimiao](https://github.com/kilimiao)  
+**许可证**: GNU General Public License v3.0  
+**项目地址**: [GitHub Repository](https://github.com/kilimiao/kf2-admin)
+
 ## 特性
 
 - 🚀 **低资源占用**: 常驻内存 < 20MB
@@ -248,9 +252,57 @@ tail -f /var/log/kf2-admin.log
 
 欢迎提交 Issue 和 Pull Request！
 
+### 贡献者
+
+- **[kilimiao](https://github.com/kilimiao)** - 项目创建者和主要维护者
+
+### 如何贡献
+
+1. Fork 本仓库
+2. 创建您的特性分支 (`git checkout -b feature/AmazingFeature`)
+3. 提交您的更改 (`git commit -m 'Add some AmazingFeature'`)
+4. 推送到分支 (`git push origin feature/AmazingFeature`)
+5. 打开一个 Pull Request
+
+### 贡献指南
+
+- 请确保您的代码符合项目的编码规范
+- 添加适当的测试和文档
+- 遵循 GPL-3.0 许可证要求
+
 ## 许可证
 
-MIT License
+本项目采用 **GNU General Public License v3.0** (GPL-3.0) 开源许可证。
+
+**版权所有 © 2024 kilimiao**
+
+本项目基于 GPL-3.0 许可证开源，您可以自由使用、修改和分发，但必须遵守许可证条款。
+
+### GPL-3.0 许可证特点
+
+- **自由使用**: 您可以自由使用、修改和分发本软件
+- **开源要求**: 如果您分发修改后的版本，必须同时提供源代码
+- **专利保护**: 包含专利许可条款，保护用户免受专利诉讼
+- **网络使用**: 通过网络使用软件时，用户有权获得源代码
+
+### 许可证要求
+
+1. **源代码可用性**: 分发软件时必须提供源代码
+2. **许可证声明**: 必须保留原始许可证声明
+3. **修改声明**: 修改后的版本必须明确标注
+4. **专利许可**: 自动授予相关专利的使用许可
+
+### 完整许可证
+
+完整的许可证文本请查看 [LICENSE](LICENSE) 文件。
+
+### 许可证选择原因
+
+选择 GPL-3.0 的原因：
+- 确保软件始终保持开源和自由
+- 保护用户和开发者的权益
+- 促进开源社区的合作和贡献
+- 防止软件被专有化
 
 ## 更新日志
 

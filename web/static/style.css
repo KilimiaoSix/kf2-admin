@@ -373,3 +373,34 @@ section h2 {
 ::-webkit-scrollbar-thumb:hover {
     background: #555;
 }
+
+/* 页脚样式 */
+.footer {
+    margin-top: 50px;
+    padding: 20px 0;
+    border-top: 1px solid #333;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer p {
+    margin: 5px 0;
+    color: #888888;
+    font-size: 0.9rem;
+}
+
+.footer a {
+    color: #00ff88;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #00cc6a;
+    text-decoration: underline;
+}

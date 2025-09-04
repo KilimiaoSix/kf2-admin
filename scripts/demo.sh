@@ -3,6 +3,9 @@
 # KF2 Admin 演示脚本
 
 echo "=== KF2 Admin 项目演示 ==="
+echo "作者: kilimiao"
+echo "许可证: GPL-3.0"
+echo ""
 echo ""
 
 # 显示项目结构
@@ -37,3 +40,9 @@ echo "4. 使用默认凭据登录"
 
 echo ""
 echo "📚 更多信息请查看 README.md"
+echo ""
+echo "📄 许可证: GNU General Public License v3.0 (GPL-3.0)"
+echo "   查看完整许可证: cat LICENSE"
+echo ""
+echo "👨‍💻 作者: kilimiao"
+echo "🌐 GitHub: https://github.com/kilimiao"
